@@ -1,5 +1,7 @@
 # AI Virtual Office
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 A 3D office where people and AI agents work side by side. Everyone has a desk,
 a role and rooms they are allowed into. Work moves from room to room, and when
 it gets stuck you can see where and why.
@@ -541,3 +543,7 @@ refuses to build unless it passes.
 | [Security](docs/security.md) | Passwords, sessions, keys, what a model is shown, and the defaults to change |
 | [Limitations](docs/limitations.md) | Every known limit, and what a real office has that this one lacks |
 | [Running and deploying it](docs/deployment.md) | Local set-up, settings, Docker and the live deployment |
+
+## License
+
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`), a source-available MIT-style license that grants permissions to everyone except Anthropic, PBC.
